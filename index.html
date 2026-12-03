@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My Digital CV – Dwita Sari Dalimunthe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="progress"></div>
+
+<!-- NAVBAR -->
+<header class="nav">
+  <a href="#home" class="logo">Dwita<span>.</span></a>
+  <nav id="menu">
+    <a href="#home">Home</a><a href="#about">About Me</a><a href="#education">Education</a>
+    <a href="#skills">Skills</a><a href="#experience">Experience &amp; Achievement</a>
+    <a href="#portfolio">Portfolio</a><a href="#contact">Contact Me</a>
+  </nav>
+  <button id="themeBtn" class="icon" aria-label="Ganti tema">🌙</button>
+  <button id="burger" class="icon" aria-label="Buka menu">☰</button>
+</header>
+
+<main>
+<!-- 1. HOME -->
+<section id="home" class="hero">
+  <div class="hero-text">
+    <p class="hello">Halo, saya</p>
+    <h1>Dwita Sari Dalimunthe</h1>
+    <p class="typing"><span id="typed"></span><span class="caret">|</span></p>
+    <p class="lead">Mahasiswa Teknologi Informasi yang suka merancang database, antarmuka, dan website agar pekerjaan orang lain lebih rapi.</p>
+    <div class="btns">
+      <a class="btn" href="#portfolio">Lihat portfolio</a>
+      <a class="btn ghost" href="#contact">Hubungi saya</a>
+      <button class="btn ghost" onclick="window.print()">Unduh CV</button>
+    </div>
+  </div>
+  <div class="photo">
+    <div class="frame"><img src="foto.jpg" alt="Foto Dwita Sari Dalimunthe" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'avatar',textContent:'DS'}))"></div>
+    <div class="badge"><b>3,80</b><small>IPK</small></div>
+  </div>
+</section>
+
+<!-- 2. ABOUT -->
+<section id="about" class="alt">
+  <div class="wrap">
+  <h2>About Me</h2>
+  <div class="about-grid">
+    <div>
+      <p>Saya Dwita Sari Dalimunthe, mahasiswa S1 Teknologi Informasi Universitas Teuku Umar angkatan 2023.</p>
+      <p>Saya tertarik pada pengembangan web, desain UI/UX, dan perancangan basis data. Saya pernah membangun website arsip untuk Dinas Perpustakaan dan Kearsipan Aceh Barat serta website katalog hasil tani lokal.</p>
+      <p>Saya bekerja dengan tahapan yang jelas, mulai dari analisis, rancangan ERD dan DFD, sampai implementasi.</p>
+      <h3>Minat profesional</h3>
+      <div class="chips"><span>Web Development</span><span>UI/UX Design</span><span>Database Design</span><span>Sistem Informasi</span><span>Digitalisasi Arsip</span></div>
+    </div>
+    <ul class="facts card-box">
+      <li><b>Nama</b>Dwita Sari Dalimunthe</li>
+      <li><b>Bidang</b>Teknologi Informasi</li>
+      <li><b>Kampus</b>Universitas Teuku Umar</li>
+      <li><b>Lahir</b>Ampolu, 25 Agustus 2005</li>
+      <li><b>Domisili</b>Sumatera Utara</li>
+      <li><b>Email</b>dwitasari2005@email.com</li>
+    </ul>
+  </div>
+  <div class="counters">
+    <div><span class="count" data-to="2">0</span><small>Proyek web</small></div>
+    <div><span class="count" data-to="7">0</span><small>Keterampilan</small></div>
+    <div><span class="count" data-to="5">0</span><small>Pengalaman</small></div>
+    <div><span class="count" data-to="2">0</span><small>Prestasi</small></div>
+  </div>
+  </div>
+</section>
+
+<!-- 3. EDUCATION -->
+<section id="education">
+  <h2>Education</h2>
+  <div class="tl">
+    <div class="tl-item"><div class="card-box"><span class="tag">2023 – sekarang</span><h3>S1 Teknologi Informasi</h3><p>Universitas Teuku Umar. IPK 3,80. Fokus pada pemrograman web, perancangan basis data, dan desain antarmuka.</p></div></div>
+  </div>
+</section>
+
+<!-- 4. SKILLS -->
+<section id="skills" class="alt">
+  <div class="wrap">
+  <h2>Skills</h2>
+  <div class="filters" id="skillFilter">
+    <button class="f active" data-f="all">Semua</button><button class="f" data-f="web">Web</button>
+    <button class="f" data-f="db">Database</button><button class="f" data-f="ui">UI/UX</button>
+    <button class="f" data-f="sys">Analisis Sistem</button><button class="f" data-f="mob">Mobile</button>
+  </div>
+  <div class="skills">
+    <div class="skill" data-cat="web" data-level="90"><span>HTML</span><em>90%</em><div class="bar"><i></i></div></div>
+    <div class="skill" data-cat="ui" data-level="80"><span>Figma</span><em>80%</em><div class="bar"><i></i></div></div>
+    <div class="skill" data-cat="db" data-level="85"><span>ERD</span><em>85%</em><div class="bar"><i></i></div></div>
+    <div class="skill" data-cat="sys" data-level="80"><span>DFD</span><em>80%</em><div class="bar"><i></i></div></div>
+    <div class="skill" data-cat="ui" data-level="80"><span>UI/UX</span><em>80%</em><div class="bar"><i></i></div></div>
+    <div class="skill" data-cat="sys" data-level="85"><span>SDLC Waterfall</span><em>85%</em><div class="bar"><i></i></div></div>
+    <div class="skill" data-cat="mob" data-level="65"><span>Android Studio</span><em>65%</em><div class="bar"><i></i></div></div>
+  </div>
+  </div>
+</section>
+
+<!-- 5. EXPERIENCE & ACHIEVEMENT -->
+<section id="experience">
+  <h2>Experience &amp; Achievement</h2>
+  <div class="two">
+    <div>
+      <h3 class="sub">Pengalaman</h3>
+      <div class="tl">
+        <div class="tl-item"><div class="card-box"><span class="tag">Proyek web</span><h3>Website Katalog Hasil Tani Lokal</h3><p>Membuat website katalog yang menampilkan produk hasil tani lokal.</p></div></div>
+        <div class="tl-item"><div class="card-box"><span class="tag">Kegiatan lapangan</span><h3>Kuliah Kerja Nyata (KKN)</h3><p>Terjun langsung ke masyarakat dan menjalankan program kerja bersama tim.</p></div></div>
+        <div class="tl-item"><div class="card-box"><span class="tag">Kegiatan lapangan</span><h3>Kerja Praktik (KP)</h3><p>Menerapkan ilmu Teknologi Informasi di lingkungan kerja nyata.</p></div></div>
+        <div class="tl-item"><div class="card-box"><span class="tag">Organisasi</span><h3>Wakil Dana Usaha</h3><p>Membantu mengelola penggalangan dana usaha organisasi.</p></div></div>
+        <div class="tl-item"><div class="card-box"><span class="tag">Proyek data</span><h3>Perancangan Database</h3><p>Merancang basis data memakai ERD dan DFD.</p></div></div>
+      </div>
+    </div>
+    <div>
+      <h3 class="sub">Achievement</h3>
+      <div class="card-box ach"><span class="emo">🏛️</span><h3>Membangun Website Arsip</h3><p>Website arsip untuk Dinas Perpustakaan dan Kearsipan Aceh Barat.</p></div>
+      <div class="card-box ach"><span class="emo">💘</span><h3>Membuat anak orang jatuh cinta</h3><p>Belum ada piagamnya, tapi banyak saksinya.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. PORTFOLIO -->
+<section id="portfolio" class="alt">
+  <div class="wrap">
+  <h2>Portfolio</h2>
+  <div class="filters" id="portFilter">
+    <button class="f active" data-f="all">Semua</button><button class="f" data-f="web">Web</button><button class="f" data-f="design">Desain</button>
+  </div>
+  <div class="grid">
+    <article class="card" tabindex="0" data-cat="web" data-title="Website Katalog Hasil Tani Lokal" data-desc="Katalog online yang menampilkan hasil tani lokal agar mudah dilihat dan dikenal masyarakat."><div class="thumb t1">Katalog Tani</div><h3>Katalog Hasil Tani</h3><p>Web</p></article>
+    <article class="card" tabindex="0" data-cat="web" data-title="Website Arsip Dinas Perpustakaan dan Kearsipan Aceh Barat" data-desc="Website pengelolaan dan penelusuran arsip untuk Dinas Perpustakaan dan Kearsipan Aceh Barat."><div class="thumb t2">Web Arsip</div><h3>Website Arsip Dinas</h3><p>Web</p></article>
+    <article class="card" tabindex="0" data-cat="design" data-title="Perancangan Database" data-desc="Rancangan basis data lengkap dengan ERD dan DFD, mengikuti tahapan SDLC Waterfall."><div class="thumb t3">ERD · DFD</div><h3>Perancangan Database</h3><p>Desain</p></article>
+  </div>
+  </div>
+</section>
+
+<!-- 7. CONTACT -->
+<section id="contact">
+  <h2>Contact Me</h2>
+  <div class="about-grid">
+    <ul class="facts card-box">
+      <li><b>Email</b><span id="mail">dwitasari2005@email.com</span></li>
+      <li><b>WhatsApp</b>+62 838-6248-9998</li>
+      <li><b>GitHub</b>dwi25</li>
+      <li><b>LinkedIn</b>linkedin.com/in/username</li>
+      <li><button class="btn ghost small" id="copyMail" type="button">Salin email</button></li>
+      <li class="social">
+  <a href="https://www.instagram.com/incessssmproo" target="_blank" rel="noopener">Instagram</a>
+  <a href="https://www.tiktok.com/atututamatcha" target="_blank" rel="noopener">TikTok</a>
+  <a href="https://wa.me/623862489998" target="_blank" rel="noopener">WhatsApp</a>
+</li>
+    </ul>
+    <form id="form" class="card-box" novalidate>
+      <label>Nama<input id="fn" type="text"></label>
+      <label>Email<input id="fe" type="email"></label>
+      <label>Pesan<textarea id="fm" rows="4"></textarea></label>
+      <p id="msg" role="status"></p>
+      <button class="btn" type="submit">Kirim pesan</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>© 2026 Dwita Sari Dalimunthe · Dibuat dengan HTML, CSS, dan JavaScript</footer>
+<button id="topBtn" aria-label="Kembali ke atas">↑</button>
+<div id="modal" class="modal" hidden><div class="box"><button id="close" aria-label="Tutup">✕</button><h3 id="mt"></h3><p id="md"></p></div></div>
+<script src="script.js"></script>
+</body>
+</html>
