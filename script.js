@@ -51,7 +51,6 @@ $('#modal').onclick=e=>{if(e.target.id==='modal')e.target.hidden=true};
 addEventListener('keydown',e=>{if(e.key==='Escape')$('#modal').hidden=true});
 
 // Fitur 8: salin email
-$('#copyMail').onclick=async e=>{try{await navigator.clipboard.writeText($('#mail').textContent);e.target.textContent='Email tersalin'}catch{e.target.textContent='Gagal menyalin'}setTimeout(()=>e.target.textContent='Salin email',1800)};
 
 // Fitur 9: validasi formulir kontak
 $('#form').onsubmit=e=>{e.preventDefault();
